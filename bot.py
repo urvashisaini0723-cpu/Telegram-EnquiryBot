@@ -513,13 +513,38 @@ def start_health_server():
     import threading
 
     class Handler(BaseHTTPRequestHandler):
-        def do_GET(self):
-            body = b"OK - Telegram EnquiryBot is running"
-            self.send_response(200)
+        # path -> body. "/health" & "/ping" are for external keep-alive
+        # cron/uptime pings so Render free web service does not sleep.
+        ROUTES = {
+            "/": b"OK - Telegram EnquiryBot is running",
+            "/health": b"OK",
+            "/ping": b"pong",
+            "/bing": b"pong",
+        }
+
+        def _reply(self, head_only=False):
+            from urllib.parse import urlparse
+
+            path = urlparse(self.path).path
+            if len(path) > 1:
+                path = path.rstrip("/")
+            body = self.ROUTES.get(path)
+            if body is None:
+                body = b"Not Found"
+                self.send_response(404)
+            else:
+                self.send_response(200)
             self.send_header("Content-Type", "text/plain")
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
-            self.wfile.write(body)
+            if not head_only:
+                self.wfile.write(body)
+
+        def do_GET(self):
+            self._reply()
+
+        def do_HEAD(self):
+            self._reply(head_only=True)
 
         def log_message(self, *args):
             pass
