@@ -1,0 +1,300 @@
+# INSTITUTE KNOWLEDGE BASE
+
+## Institute Details
+
+- Institute name: Zed-King Group of Institute, Kaithal
+- Short introduction: Zed-King Group of Institute is Kaithal's #1 NIELIT authorized, Indian Government certified computer training centre, established in 2006. With 18+ years of experience, we have trained over 20,000 students across 4 branches in Kaithal, Haryana. We offer 30+ government-approved IT courses including CCC, BCC, O Level, A Level, CCC Plus, Office Automation, Data Entry, AI Digital Pro, Python, Java, C Programming, Hardware & Networking, Tally Prime, SSC/HSSC coaching and more. All courses provide Indian Government recognized certificates. Our tagline is "Computer Sikho, Rojgaar Pao".
+- Established year: 2006
+- Address: Main Branch — Kaithal - Pundri - Karnal Rd, near New Bus Stand, opp. Hanuman Vatika, Friends Colony, Kaithal, Haryana – 136027. Other branches: Galaxy Axis Coaching Point (Near New Bus Stand, Hanuman Vatika Chowk, Kaithal – 136027); Zed-King Institute of Fire & Safety (Kaithal - Pundri - Karnal Rd, near New Bus Stand, opp. Hanuman Vatika, Friends Colony, Kaithal – 136027); HARTRON Skill Centre (HARTRON KAITHAL, Pehowa Chowk, Gobind Colony, Adarsh Nagar, Kaithal, Haryana – 136027).
+- Google Maps link: Not available
+- Website: https://zedking.in
+- Email: [email protected]
+- Working hours: Monday – Saturday: 7:00 AM – 6:00 PM
+
+## Courses Offered
+
+### DVP-BCC — Digital Village Project for BCC
+- Duration: 3 Months
+- Mode: Classroom
+- Eligibility: Open to all (beginner)
+- Batch timings: Morning, afternoon and evening batches available (Monday – Saturday)
+- Course fee: ₹6,000
+- Subjects/syllabus: Basic Computing, Digital Services, Online Applications
+
+### CCC — Course on Computer Concepts
+- Duration: 3 Months
+- Mode: Classroom
+- Eligibility: Class 10th pass or above; no prior computer knowledge needed
+- Batch timings: Morning, afternoon and evening batches available (Monday – Saturday); fast-track batches available
+- Course fee: ₹6,000
+- Subjects/syllabus: Computer Fundamentals, Office Tools, Internet Applications
+
+### DVP-CCC — Digital Village Project for CCC
+- Duration: 3 Months
+- Mode: Classroom
+- Eligibility: Open to all (beginner)
+- Batch timings: Morning, afternoon and evening batches available (Monday – Saturday)
+- Course fee: ₹6,000
+- Subjects/syllabus: Computer Literacy, E-Governance, Digital Payments
+
+### O Level Computer Course
+- Duration: Not specified (NIELIT course)
+- Mode: Classroom
+- Eligibility: Class 10th pass or above
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: NIELIT O Level syllabus; government certified for IT posts (Group B & C)
+
+### A Level Computer Course
+- Duration: Not specified (NIELIT course)
+- Mode: Classroom
+- Eligibility: O Level or equivalent
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: NIELIT A Level syllabus; advanced government IT diploma
+
+### CCC Plus — Enhanced Computer Course
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Enhanced CCC syllabus
+
+### Python Programming
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Python programming for software and technology roles
+
+### Java Programming
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Java for software development
+
+### C Programming
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: C programming fundamentals
+
+### Hardware & Networking
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Hardware and networking
+
+### Tally Prime with GST
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Accounting and finance careers
+
+### Digital Marketing
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Online marketing and freelancing
+
+### Cyber Security
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Cyber security fundamentals
+
+### Office Automation & Accounting
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Office automation and accounting
+
+### Web Technology
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Web technology
+
+### Data Analysis Associate
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Data analysis
+
+### Software Development
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Software development
+
+### Digital Accounting
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Digital accounting
+
+### Artificial Intelligence
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Artificial intelligence
+
+### IoT — Internet of Things
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Internet of things
+
+### Graphic Designing
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Graphic design
+
+### Web Designing & Multimedia
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Web design and multimedia
+
+### CCA — Certificate in Computer Applications
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Computer applications certificate
+
+### ADCA — Advanced Diploma in Computer Applications
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Advanced computer applications diploma
+
+### DCA — Diploma in Computer Applications
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Computer applications diploma
+
+### Fire & Safety — Diploma/Certificate in Fire and Industrial Safety
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Government-approved fire and industrial safety diploma/certificate
+
+### Data Entry
+- Duration: Not specified
+- Mode: Classroom
+- Eligibility: Open to all
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: Data entry operator training
+
+### AI Digital Pro
+- Duration: 6 Months
+- Mode: Classroom
+- Eligibility: 10th pass or above
+- Batch timings: Morning, afternoon and evening batches available
+- Course fee: Not specified on website
+- Subjects/syllabus: AI basics, chat and image models, video AI, music and voice AI, website building, deployment, backend, portfolio, custom AI agents, Telegram bots, automation, voice agents
+
+## Admission
+
+- Admission process: Call or WhatsApp +91-9416111612 for free counseling. Counselors suggest the right course based on goals, qualification and budget. Visit the Kaithal campus with Aadhar card, latest marksheet and 2 passport photos; same-day enrollment available. You can also apply through the online admission form on the website. Join the next batch slot.
+- Admission deadline: Ongoing; new batches start every month
+- Demo class: Yes — free demo class before enrollment (1-day demo for AI Digital Pro, 2-day demo for CCC)
+- Documents required: Aadhar card, latest marksheet, 2 passport photos
+- Scholarship or discount: Monthly installments available; no hidden charges; fees include study material and exam registration
+- Refund policy: Not specified on website
+
+## Facilities
+
+- Classrooms: Modern computer labs with advanced high-tech infrastructure
+- Study material: Provided; fees include study material and exam registration
+- Library: Not specified on website
+- Computer/lab access: Advanced high-tech computer labs available
+- Transport: Not specified on website
+- Hostel: Not specified on website
+
+## Faculty
+
+- The institute has expert faculty with 10+ years of experience.
+- Faculty members listed on the official website:
+  - Ms. Geeta Rani — Assistant Professor (Python), MCA, ECC, Python Certificate NIELIT, 10 Years experience
+  - Ms. Manupriya — Assistant Professor (Computer Fundamental), M.Com, B.Ed, 7.7 Years experience
+  - Ms. Kajal — Assistant Professor (Accounting), CA, MBA, 4 Years experience
+- Doubt-solving support: Available. Students can ask doubts during/after class and via the institute's official channels.
+
+## Tests and Results
+
+- Test series: Not specified on website
+- Mock tests: Not specified on website
+- Past results: 90%+ results consistent; thousands of students placed across Haryana and India
+
+## Placement
+
+- Placement assistance: Yes, 100% placement assistance. ZedKing Institute organizes Mega Job Fairs in collaboration with NIELIT and connects students directly with government and private sector employers.
+- Recruiting companies: Government and private sector employers across Haryana and India
+- Placement record: Thousands of students placed
+
+## Frequently Asked Questions
+
+Q: What is Zed-King Group of Institute, Kaithal?
+A: Zed-King Group of Institute is Kaithal's #1 NIELIT authorized, Indian Government certified computer training centre, established in 2006. With 20+ years of experience, we have trained over 20,000 students across 4 branches in Kaithal, Haryana.
+
+Q: Which government-approved courses are available at ZedKing Kaithal?
+A: NIELIT certified courses (CCC, BCC, O Level, A Level, CCC Plus), Office Automation, Data Entry, AI Digital Pro, Python, Java, C Programming, Hardware & Networking, Tally Prime, SSC/HSSC coaching and more. All courses provide Indian Government recognized certificates.
+
+Q: Is ZedKing Institute recognized by the Government of India?
+A: Yes. Zed-King Group of Institute is an authorized study centre of NIELIT (National Institute of Electronics and Information Technology), under MeitY, Ministry of Electronics & IT, Government of India. All NIELIT certificates are valid for Haryana and Central Government jobs.
+
+Q: What is the address and contact number of ZedKing Kaithal?
+A: ZedKing Institute is located at Near New Bus Stand, opp. Hanuman Vatika, Friends Colony, Kaithal, Haryana 136027. Contact: +91-9416111612.
+
+Q: What courses can I do after Class 10th or 12th at ZedKing?
+A: After Class 10th or 12th, you can enroll in CCC, BCC, O Level, CCA, Digital Marketing, Tally Prime, or any short/medium-term course at ZedKing Kaithal.
+
+Q: Does ZedKing Institute provide placement assistance after course completion?
+A: Yes. ZedKing Institute organizes Mega Job Fairs in collaboration with NIELIT and connects students directly with government and private sector employers.
+
+Q: How many years of experience does ZedKing Institute have?
+A: Founded in 2006, giving 18+ years of experience in IT education and skill development.
