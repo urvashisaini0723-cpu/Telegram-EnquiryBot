@@ -500,9 +500,39 @@ def acquire_lock():
     atexit.register(lambda: LOCK_FILE.exists() and LOCK_FILE.unlink())
 
 
+def start_health_server():
+    """Tiny HTTP server on $PORT so Render (web service) keeps the bot alive.
+
+    Render free web services must bind a port, otherwise deploy fails with
+    "port scan timeout". Locally PORT is unset, so nothing extra runs.
+    """
+    port = os.getenv("PORT", "").strip()
+    if not port:
+        return
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    import threading
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            body = b"OK - Telegram EnquiryBot is running"
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *args):
+            pass
+
+    server = ThreadingHTTPServer(("0.0.0.0", int(port)), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    log.info("Health server listening on port %s", port)
+
+
 def main():
     acquire_lock()
     load_memory()
+    start_health_server()
     app = Application.builder().token(BOT_TOKEN).concurrent_updates(True).build()
     private = filters.ChatType.PRIVATE
     app.add_handler(CommandHandler("start", start, filters=private))
